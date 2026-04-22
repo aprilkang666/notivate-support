@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notivate Support</title>
+  <meta name="description" content="Support and contact information for the Notivate iOS app." />
+  <style>
+    :root {
+      --primary: #1C6FBA;
+      --text: #1A3A5C;
+      --muted: #5A7A9B;
+      --card: #EDF4FB;
+      --border: #C5DDEF;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 40px 20px 80px;
+      color: var(--text);
+      line-height: 1.6;
+      background: #FFFFFF;
+    }
+    header { margin-bottom: 32px; }
+    h1 { color: var(--primary); font-size: 32px; margin: 0 0 8px; font-weight: 800; }
+    .tagline { color: var(--muted); font-size: 16px; margin: 0; }
+    h2 { color: var(--primary); font-size: 20px; margin-top: 36px; margin-bottom: 12px; }
+    a { color: var(--primary); }
+    .card { background: var(--card); padding: 20px 24px; border-radius: 14px; border: 1px solid var(--border); margin-top: 12px; }
+    .faq-item { margin-top: 20px; }
+    .faq-q { font-weight: 700; color: var(--text); margin-bottom: 4px; }
+    .faq-a { color: var(--muted); margin: 0; }
+    footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--border); color: var(--muted); font-size: 14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Notivate Support</h1>
+    <p class="tagline">Remember the people you meet. Follow up with them over time.</p>
+  </header>
+
+  <section>
+    <h2>Contact Us</h2>
+    <div class="card">
+      <p>For questions, bug reports, or feature requests, email us at:</p>
+      <p><strong><a href="mailto:kowin@specter.co">kowin@specter.co</a></strong></p>
+      <p>We typically respond within 1–2 business days.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <p class="faq-q">How do I add a contact?</p>
+      <p class="faq-a">Tap "Add New" in the tab bar, then enter the person's name and a short note about them. You can also scan their LinkedIn QR code to auto-fill their profile.</p>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-q">How do follow-ups work?</p>
+      <p class="faq-a">When you add or edit a contact, you can schedule follow-up reminders (e.g., +1 day, +3 days, +7 days, or a custom date). Follow-ups appear in the Follow-ups tab and trigger a local notification on the due date.</p>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-q">Is my data backed up to the cloud?</p>
+      <p class="faq-a">No. All contacts and follow-ups are stored locally on your device only. If you delete the app, your data is removed.</p>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-q">Why does the app ask for camera permission?</p>
+      <p class="faq-a">The camera is used only to scan LinkedIn QR codes when adding a new contact. Notivate does not record video or photos.</p>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-q">Why does the app ask for notification permission?</p>
+      <p class="faq-a">Notifications are used to remind you about scheduled follow-ups on their due date. You can decline and the app will still work — you'll just see reminders inside the app instead.</p>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-q">I lost my contacts. What happened?</p>
+      <p class="faq-a">Because data is stored locally, deleting or reinstalling the app will remove all contacts. Restoring from an iCloud device backup should bring them back.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Privacy</h2>
+    <div class="card">
+      <p>Notivate does not collect, transmit, or share any personal data. Everything you enter stays on your device. No analytics, no tracking, no third-party SDKs.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© <span id="year"></span> Notivate. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
